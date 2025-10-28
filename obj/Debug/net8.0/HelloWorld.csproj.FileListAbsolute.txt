@@ -1,0 +1,14 @@
+d:\Antra C#\HelloWorld\bin\Debug\net8.0\HelloWorld.exe
+D:\Antra C#\HelloWorld\bin\Debug\net8.0\HelloWorld.deps.json
+D:\Antra C#\HelloWorld\bin\Debug\net8.0\HelloWorld.runtimeconfig.json
+d:\Antra C#\HelloWorld\bin\Debug\net8.0\HelloWorld.dll
+d:\Antra C#\HelloWorld\bin\Debug\net8.0\HelloWorld.pdb
+d:\Antra C#\HelloWorld\obj\Debug\net8.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+d:\Antra C#\HelloWorld\obj\Debug\net8.0\HelloWorld.AssemblyInfoInputs.cache
+d:\Antra C#\HelloWorld\obj\Debug\net8.0\HelloWorld.AssemblyInfo.cs
+d:\Antra C#\HelloWorld\obj\Debug\net8.0\HelloWorld.csproj.CoreCompileInputs.cache
+d:\Antra C#\HelloWorld\obj\Debug\net8.0\HelloWorld.dll
+d:\Antra C#\HelloWorld\obj\Debug\net8.0\refint\HelloWorld.dll
+d:\Antra C#\HelloWorld\obj\Debug\net8.0\HelloWorld.pdb
+D:\Antra C#\HelloWorld\obj\Debug\net8.0\HelloWorld.genruntimeconfig.cache
+D:\Antra C#\HelloWorld\obj\Debug\net8.0\ref\HelloWorld.dll
